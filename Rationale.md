@@ -72,10 +72,10 @@ Library code should be unaware that is is being called via a web service. No cod
 
 Where possible code which interacts with the disk or java classes directly are placed in the interop 
 
-## HTML Parsing
+## Feed format
 
-- HIckory is used for html parsing because the selectors are a great way to select code from soup.
-- This is relatively brittle to changes to the atom data structure but I think this is unavoidable. (Some kind of integration test to validate that it is still pulling data?)
+- Uses the json format from the Flickr feed because json is a well supported and simple format.
+- (Ed: The git log shows that in some early haste I missed the fact that json was an option. Most of the work was completed using hickory to read the atom text and parse the html which was much more complex. It didn't take long to replace this with json once I realised.)
 
 ## Known Issues
 
