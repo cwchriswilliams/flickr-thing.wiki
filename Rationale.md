@@ -59,6 +59,7 @@ Rich comment blocks `(comment ,,,,)` can be found at the bottom of some files. T
 - Tests mostly represent Happy-Path testing
 - (Ed: I don't have a lot of experience with large clojure projects. Testing for unusual cases feels a little less natural and idiomatic with Clojure. Similarly, there are some *difficult to test* sections of the code that in other languages would be tested with mocks but not sure how to deal with this in Clojure.)
 - There is an integration test that tests that given a previously retrieved input atom-data we can extract all the correct urls. These urls are unlikely to be usable forever so should not be relied on for downloading.
+- The improve-testability branch contains some experiments in making the code more testable
 
 ## Routes/Controllers/Library
 
